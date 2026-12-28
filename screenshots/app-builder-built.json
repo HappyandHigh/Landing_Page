@@ -1,0 +1,42 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Andy Casas",
+      "hasCanvas": false,
+      "bodyTextLen": 481,
+      "bodyTextHash": "7f2240082ad0bd9f0a76c27ccbe1fbce19afe33caaffa2d9d55b9afa9e16c542",
+      "bodyTextPrefix": "AC Open for select work Andy Casas San Francisco I design and bu",
+      "horizontalOverflow": false,
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Andy Casas",
+      "hasCanvas": false,
+      "bodyTextLen": 478,
+      "bodyTextHash": "fab9bdc8d0040fdf42a3ff1c85580a2ed33640d4b0cd392672d8dac177dc6ea8",
+      "bodyTextPrefix": "Open for select work Andy Casas San Francisco I design and build",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: console/page errors appeared (1)"
+  ]
+}
